@@ -24,7 +24,6 @@ Hint: Want to get notified when games are on? go to [b]Channels & Roles[/b] on o
 Hint: Drones and thruster sticks got nerfed.
 Hint: A weapon's Electronivity affects how effective it is against [b]Shield HP[/b].
 Hint: A weapon's Protonivity affects how effective it is against Tower and Reactor crystals.
-Hint: Mechs will wind-up and go faster when going forwards in a straight line.
 Hint: Ski's now apply thrust and are no longer useless.
 Hint: People are more likely to join the game if people are in Discord voice chats.
 Hint: Player activity spikes on weekends.
