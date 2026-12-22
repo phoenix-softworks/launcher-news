@@ -24,7 +24,7 @@ Hint: Want to get notified when games are on? go to [b]Channels & Roles[/b] on o
 Hint: Drones and thruster sticks got nerfed.
 Hint: A weapon's Electronivity affects how effective it is against [b]Shield HP[/b].
 Hint: A weapon's Protonivity affects how effective it is against Tower and Reactor crystals.
-Hint: Ski's now apply thrust and are no longer useless.
+Hint: Skis now apply their own thrust and are no longer useless.
 Hint: People are more likely to join the game if people are in Discord voice chats.
 Hint: Player activity spikes on weekends.
 Hint: Mech legs now ramp up in speed when going in straight lines, with higher tiers taking longer to ramp up but have a higher speed multiplier.
@@ -38,7 +38,7 @@ Hint: There is a promocode on the mothership... Have fun searching for it!
 Hint: Smart Nano Evenly Distributes Guns across all players within range.
 Hint: When Plasma deals damage, [b]Barrier Protection[/b] decides how much of it passes to the first neighbouring cube (e.g. 70% means 30% of the damage passes on).
 Hint: When Rail/Tesla deals damage, [b]Resistivity[/b] decides how much of it passes to the first neighbouring cube (e.g. 70% means 30% of the damage passes on).
-Hint: When Tesla deals damage is passes on damage to neighbouring cubes using this formula: 35% x (1 - [b]Barrier Protection[/b])  +  (-5%) x (1 - [b]Rail Resistivity[/b])
+Hint: When Tesla deals damage, it passes on damage to the first neighbouring cubes using this formula: 35% x (1 - [b]Barrier Protection[/b])  +  (-5%) x (1 - [b]Rail Resistivity[/b])
 Hint: [b]Barrier Protection[/b] and [b]Rail Resistivity[/b] does not apply to [b]Shield HP[/b].
 Hint: Mech legs [b]Shield HP[/b] take full damage from rail despite them normally doing less damage to shields.
 Hint: Effectiveness of healing is halved when you take [b]Normal HP[/b] damage, over time the effectiveness increases back to normal, and even over. 
