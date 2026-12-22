@@ -45,7 +45,7 @@ Hint: Effectiveness of healing is halved when you take [b]Normal HP[/b] damage, 
 Hint: Auto-aim/smart nano heal cubes based on how long it has been destroyed, while manual aim heals the cubes closest to where the beam hits.
 Hint: Minimap shows if people are above or below you.
 Hint: Mech legs walk at the speed of the slowest leg on your robot.
-Hint: The protonium reactor has 90% damage reduction initially, ramping up to 50% over 10 minutes. 
+Hint: The protonium reactor has 90% damage reduction initially, ramping down to 50% over 10 minutes. 
 Hint: Rails are 100% accurate when on the ground.
 Hint: TX weapons are prioritised when shooting if they have line of sight.
 Hint: When building, your robot saves every few minutes. (Please don't ignore the disconnected from server warning and keep building, restart your game D:)
