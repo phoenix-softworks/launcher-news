@@ -1,8 +1,8 @@
 Welcome to Robocraft 2015!
-Robo1 is not GARY!
+Hint: Robo1 is not GARY!
 Hint: You can edit various game settings within the [b]Config.xml[/b] file. Use [b]Tools/ConfigEditor.exe[/b] for more convenient editting!
 Hint: You can change FPS limits in the [b]Config.xml[/b] file.
-Hint: Use command [i]/changes[/i] while in the mothership to open a document listing all changes made.
+Hint: Use the ingame chat command [i]/changes[/i] while in the mothership to open a document listing all changes made.
 Hint: Plasma projectiles are larger against air targets.
 Hint: Manual fire with nano will heal cubes closest to the beam.
 Hint: Starter bots are available in the Roboshop!
@@ -10,17 +10,17 @@ Hint: Export bots using /export to share your robot with friends! Access exporte
 Hint: Rudders apply forces on the front tip, while wings apply forces at their center.
 Hint: Shift click in the tech tree to unlock without confirmation.
 Hint: Shift click to buy/sell 10 cubes, Ctrl for 100, and both for 1,000!
-Hint: Use chat command [i]/discord[/i] while in game to open the invite link to our Discord server!
+Hint: Use the ingame chat command [i]/discord[/i] while in game to open the invite link to our Discord server!
 Hint: Find all the thruster easter eggs! One on every map!
 Hint: T8 insect legs now leap forward!
 Hint: There is a thing such as too many shields.
 Hint: Cubes differ in weight and health based on the shape.
 Thank you for coming back!
 Hint: Have at least 6 guns for maximum firepower.
-Hint: T1-T9 cubes/parts are hidden by default, you can un-hide them via the [b]Config.XML[/b] file
-Hint: Use chat command [i]/map[/i] along with a map name to select a different map for practice mode
-Hint: Use chat command [i]/replay[/i] and provide a replay file name to watch it!
-Want to get notified when games are on? go to [b]Channels & Roles[/b] on our Discord server and assign yourself the [b]@Looking for Games[/b] role!
+Hint: T1-T9 cubes/parts are hidden by default, you can un-hide them via the [b]Config.XML[/b] file.
+Hint: Use the ingame chat command [i]/map[/i] along with a map name to select a different map for practice mode.
+Hint: Use the ingame chat command [i]/replay[/i] and provide a replay file name to watch it!
+Hint: Want to get notified when games are on? go to [b]Channels & Roles[/b] on our Discord server and assign yourself the [b]Looking for Games[/b] role!
 Hint: Drones and thruster sticks got nerfed.
 Hint: A weapon's Electronivity affects how effective it is against shield HP.
 Hint: A weapon's Protonivity affects how effective it is against Tower and Reactor crystals.
@@ -28,8 +28,28 @@ Hint: Mechs will wind-up and go faster when going forwards in a straight line.
 Hint: Ski's now apply thrust and are no longer useless.
 Hint: People are more likely to join the game if people are in Discord voice chats.
 Hint: Player activity spikes on weekends.
-Hint: Tank treads take less damage when overclocked.
+Hint: Mech legs now ramp up in speed when going in straight lines, with higher tiers taking longer to ramp up but have a higher speed multiplier.
+Hint: Tank treads, Insect Legs, TX Wheels and TX Hovers take less damage when overclocked.
+Hint: Lower Tier tank treads are faster than higher tier varients.
+Hint: Higher tier hovers have high base acceleration but are less effected by thrusters, while low tiers hovers do the opposite! 
 Hint: Overclocking increases the stats of movement and hardware parts.
+Hint: Battle Arena is accessible if 12 or more players are in queue.
 Hint: Descriptions of cubes when hovering over them now have more information... Read them!
 Hint: There is a promocode on the mothership... Have fun searching for it!
+Hint: Smart Nano Evenly Distributes Guns across all players within range.
+Hint: When Plasma deals damage, [b]Barrier Protection[/b] decides how much of it passes to the first neighbouring cube (e.g. 70% means 30% of the damage passes on).
+Hint: When Rail/Tesla deals damage, [b]Resistivity[/b] decides how much of it passes to the first neighbouring cube (e.g. 70% means 30% of the damage passes on).
+Hint: When Tesla deals damage is passes on damage to neighbouring cubes using this formula: 35% x (1 - [b]Barrier Protection[/b])  +  (-5%) x (1 - [b]Rail Resistivity[/b])
+Hint: [b]Barrier Protection[/b] and [b]Rail Resistivity[/b] does not apply to Shield HP.
+Hint: Mech legs shield HP take full damage from rail despite them normally doing less damage to shields.
+Hint: Effectiveness of healing is halved when you take [b]normal HP[/b] damage, over time the effectiveness increases back to normal, and even over. 
+Hint: Auto-aim/smart nano heal cubes based on how long it has been destroyed.
+Hint: Minimap shows if people are above or below you.
+Hint: Mech legs walk at the speed of the slowest leg on your robot.
+Hint: The protonium reactor has 90% damage reduction initially, ramping up to 50% over 10 minutes. 
+Hint: Rails are 100% accurate when on the ground.
+Hint: TX weapons are prioritised when shooting if they have line of sight.
+Hint: When building, your robot saves every few minutes. (Please don't ignore the disconnected from server warning and keep building, restart your game D:)
+Did you know? Ice has more friction than before, to the point that you could barely steer.
+Did you know? Radar jammers visually spin faster the more radars are in range (up to 6 radars).
 Did you ever hear the tragedy of Darth Plagueis the Wise?
