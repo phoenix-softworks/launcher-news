@@ -22,7 +22,7 @@ Hint: Use the ingame chat command [i]/map[/i] along with a map name to select a 
 Hint: Use the ingame chat command [i]/replay[/i] and provide a replay file name to watch it!
 Hint: Want to get notified when games are on? go to [b]Channels & Roles[/b] on our Discord server and assign yourself the [b]Looking for Games[/b] role!
 Hint: Drones and thruster sticks got nerfed.
-Hint: A weapon's Electronivity affects how effective it is against shield HP.
+Hint: A weapon's Electronivity affects how effective it is against [b]Shield HP[/b].
 Hint: A weapon's Protonivity affects how effective it is against Tower and Reactor crystals.
 Hint: Mechs will wind-up and go faster when going forwards in a straight line.
 Hint: Ski's now apply thrust and are no longer useless.
@@ -40,9 +40,9 @@ Hint: Smart Nano Evenly Distributes Guns across all players within range.
 Hint: When Plasma deals damage, [b]Barrier Protection[/b] decides how much of it passes to the first neighbouring cube (e.g. 70% means 30% of the damage passes on).
 Hint: When Rail/Tesla deals damage, [b]Resistivity[/b] decides how much of it passes to the first neighbouring cube (e.g. 70% means 30% of the damage passes on).
 Hint: When Tesla deals damage is passes on damage to neighbouring cubes using this formula: 35% x (1 - [b]Barrier Protection[/b])  +  (-5%) x (1 - [b]Rail Resistivity[/b])
-Hint: [b]Barrier Protection[/b] and [b]Rail Resistivity[/b] does not apply to Shield HP.
-Hint: Mech legs shield HP take full damage from rail despite them normally doing less damage to shields.
-Hint: Effectiveness of healing is halved when you take [b]normal HP[/b] damage, over time the effectiveness increases back to normal, and even over. 
+Hint: [b]Barrier Protection[/b] and [b]Rail Resistivity[/b] does not apply to [b]Shield HP[/b].
+Hint: Mech legs [b]Shield HP[/b] take full damage from rail despite them normally doing less damage to shields.
+Hint: Effectiveness of healing is halved when you take [b]Normal HP[/b] damage, over time the effectiveness increases back to normal, and even over. 
 Hint: Auto-aim/smart nano heal cubes based on how long it has been destroyed, while manual aim heals the cubes closest to where the beam hits.
 Hint: Minimap shows if people are above or below you.
 Hint: Mech legs walk at the speed of the slowest leg on your robot.
@@ -53,3 +53,4 @@ Hint: When building, your robot saves every few minutes. (Please don't ignore th
 Did you know? Ice now has more friction, before you basically couldn't turn or move in a car when on ice.
 Did you know? Radar jammers visually spin faster the more radars are in range (up to 6 radars).
 Did you ever hear the tragedy of Darth Plagueis the Wise?
+Hint: Find builds in #showcase on discord or in https://robocraftgarage.net
