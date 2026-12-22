@@ -43,13 +43,13 @@ Hint: When Tesla deals damage is passes on damage to neighbouring cubes using th
 Hint: [b]Barrier Protection[/b] and [b]Rail Resistivity[/b] does not apply to Shield HP.
 Hint: Mech legs shield HP take full damage from rail despite them normally doing less damage to shields.
 Hint: Effectiveness of healing is halved when you take [b]normal HP[/b] damage, over time the effectiveness increases back to normal, and even over. 
-Hint: Auto-aim/smart nano heal cubes based on how long it has been destroyed.
+Hint: Auto-aim/smart nano heal cubes based on how long it has been destroyed, while manual aim heals the cubes closest to where the beam hits.
 Hint: Minimap shows if people are above or below you.
 Hint: Mech legs walk at the speed of the slowest leg on your robot.
 Hint: The protonium reactor has 90% damage reduction initially, ramping up to 50% over 10 minutes. 
 Hint: Rails are 100% accurate when on the ground.
 Hint: TX weapons are prioritised when shooting if they have line of sight.
 Hint: When building, your robot saves every few minutes. (Please don't ignore the disconnected from server warning and keep building, restart your game D:)
-Did you know? Ice has more friction than before, to the point that you could barely steer.
+Did you know? Ice now has more friction, before you basically couldn't turn or move in a car when on ice.
 Did you know? Radar jammers visually spin faster the more radars are in range (up to 6 radars).
 Did you ever hear the tragedy of Darth Plagueis the Wise?
